@@ -30,3 +30,20 @@ venv/
 # Others
 *.swp
 /.tmp
+
+# Private recordings, screenshots and repository archives (local only)
+*.wav
+*.WAV
+*.mp3
+*.m4a
+*.mov
+*.MOV
+*.mp4
+*.bundle
+/EmpleoApp/imagen*.png
+/voz/MotorVozLocal/memoria_de_frases/
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
