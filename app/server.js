@@ -3260,7 +3260,7 @@ const SLACK_CLIENT_SECRET = process.env.SLACK_CLIENT_SECRET;
 if (process.env.SENDGRID_API_KEY) {
     sgMail.setApiKey(process.env.SENDGRID_API_KEY);
 }
-const EMAIL_FROM = process.env.EMAIL_FROM || 'noreply@lumina.app';
+const EMAIL_FROM = process.env.EMAIL_FROM || 'no-reply@example.com';
 
 /**
  * Helper: Obtener integración de un usuario
